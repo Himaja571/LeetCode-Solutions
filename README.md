@@ -8,6 +8,7 @@ leetcode_solutions
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0189-rotate-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0704-binary-search](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [1470-shuffle-the-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
@@ -24,6 +25,7 @@ leetcode_solutions
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0189-rotate-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,4 +39,8 @@ leetcode_solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0189-rotate-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 <!---LeetCode Topics End-->
