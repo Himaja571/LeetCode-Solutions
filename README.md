@@ -8,6 +8,7 @@ leetcode_solutions
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
@@ -58,4 +59,8 @@ leetcode_solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/Himaja571/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->
